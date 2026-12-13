@@ -75,8 +75,8 @@
         "format-bluetooth": "VOL {volume}%",
         "format-muted": "VOL --",
         "on-click": "pavucontrol",
-        "on-scroll-up": "/home/nightmare/.config/eww/scripts/osd.sh volume-up",
-        "on-scroll-down": "/home/nightmare/.config/eww/scripts/osd.sh volume-down",
+        "on-scroll-up": "$HOME/.config/eww/scripts/osd.sh volume-up",
+        "on-scroll-down": "$HOME/.config/eww/scripts/osd.sh volume-down",
         "tooltip": false
     },
 
@@ -87,7 +87,7 @@
 
     "clock": {
         "format": "{:%H:%M}",
-        "on-click": "/home/nightmare/.config/eww/scripts/toggle_signalstrip.sh",
+        "on-click": "$HOME/.config/eww/scripts/toggle_signalstrip.sh",
         "tooltip": false
     }
 }
